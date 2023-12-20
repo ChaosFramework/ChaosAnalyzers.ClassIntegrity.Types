@@ -1,0 +1,1 @@
+# ChaosAnalyzers.ClassIntegrity.Types
