@@ -22,13 +22,13 @@
     <WarningLevel>4</WarningLevel>
     <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
   </PropertyGroup>
-  <Import Project="../../ChaosPresets/ChaosPresets.Targets/Paths/Output/bin.targets" />
+  <Import Project="./submodules/ChaosPresets.Targets/Paths/Output/bin.targets" />
   <PropertyGroup>
     <DocumentationFile>$(OutputPath)/ChaosAnalyzers.ClassIntegrity.Types.XML</DocumentationFile>
   </PropertyGroup>
 
   <!-- Configuration and Platform -->
-  <Import Project="../../ChaosPresets/ChaosPresets.Targets/Configurations.targets" />
+  <Import Project="./submodules/ChaosPresets.Targets/Configurations.targets" />
 
   <!-- Included Files -->
   <ItemGroup>
