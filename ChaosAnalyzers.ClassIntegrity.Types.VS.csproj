@@ -9,7 +9,8 @@
     <ProjectStyle>VS</ProjectStyle>
   </PropertyGroup>
 
-  <Import Project="Directory.Build.props" />
+  <Import Project="submodules/ChaosPresets.Targets/Frameworks/net4.5.targets" />
+  <Import Project="submodules/ChaosPresets.Targets/Paths/Output/bin.targets" />
   <Import Project="ChaosAnalyzers.ClassIntegrity.Types.props" />
 
   <PropertyGroup>
@@ -22,6 +23,11 @@
   <ItemGroup>
     <Compile Include="source\**\*.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+
+  <!-- References -->
+  <ItemGroup>
+    <Reference Include="System" />
   </ItemGroup>
 
   <!-- Default Targets for Building CSharp Projects -->

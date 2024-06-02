@@ -18,9 +18,4 @@
   <!-- Configurations -->
   <Import Project="submodules/ChaosPresets.Targets/Configurations.targets" />
 
-  <!-- References -->
-  <ItemGroup>
-    <Reference Include="System" />
-  </ItemGroup>
-
 </Project>
